@@ -48,6 +48,7 @@ class PyCardiacGeometriesx(PythonPackage):
     version("0.18.0", sha256="7e78dbb3c10ddc58768a5ad8a3bcd0d846c2d27e8059e96784fc45b1b58e4527")
     version("0.23.0", sha256="60124daadd1e63cc27e46a24241e7094917ca995fd15fe55828b65afa30472c2")
     version("0.23.1", sha256="d49281d123d5809b40d1a8cc04d849f7b8254a5c9829352c44beb67714b4c4f0")
+    version("0.23.2", sha256="d657a91474884205acef0005411d63f7a159994679bc5ed2961fc7aa7a1d3f7e")
 
     # Python version and Build backend
     depends_on("python@3.10:", type=("build", "run"))
