@@ -61,6 +61,7 @@ The following packages are currently available in this repository:
 - [x] [adios4dolfinx](https://github.com/jorgensd/adios4dolfinx)
 - [ ] [ap_features](https://github.com/ComputationalPhysiology/ap_features)
 - [ ] [dolfinx-mpc](https://github.com/jorgensd/dolfinx_mpc)
+- [x] [cardiac-coordinates](https://github.com/ComputationalPhysiology/cardiac-coordinates)
 - [x] [cardiac-geometriesx](https://github.com/ComputationalPhysiology/cardiac-geometriesx)
 - [x] [circulation](https://github.com/ComputationalPhysiology/circulation)
 - [x] [crossbridge](https://github.com/ComputationalPhysiology/crossbridge)
@@ -77,6 +78,7 @@ The following packages are currently available in this repository:
 - [x] [mri2mesh](https://github.com/scientificcomputing/mri2mesh)
 - [x] [networks-fenicsx](https://github.com/scientificcomputing/networks-fenicsx)
 - [x] [scifem](https://github.com/scientificcomputing/scifem)
+- [x] [simcardemsx](https://github.com/ComputationalPhysiology/simcardemsx)
 - [x] [ukb-atlas](https://github.com/ComputationalPhysiology/ukb-atlas)
 
 If you see a package that is missing, please submit an [issue](https://github.com/scientificcomputing/spack_repos/issues/new?template=package.yml)
