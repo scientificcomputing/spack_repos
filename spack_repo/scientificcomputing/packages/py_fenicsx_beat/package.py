@@ -29,6 +29,7 @@ class PyFenicsxBeat(PythonPackage):
     version("0.10.0", sha256="a38fbc81155544ec5892e9e70416e024c9c6e6eb0a3862eecd7acc1ced484941")
     version("0.12.0", sha256="484a1535292bb589c2a5212ea0f96cf94d6be96fe3edb11e61b6a303889febbb")
     version("0.13.0", sha256="21de5daf2720394a82897d23745d49904e3b1a2b90d17795fd969d860ccf6133")
+    version("0.16.1", sha256="e157ae09efdf812aab6cb04a86e7a134fddb06409edaf1626f7284ca981c29a8")
 
     variant(
         "cardiac-geometries", default=True, description="Add cardiac geometries as a dependency"
