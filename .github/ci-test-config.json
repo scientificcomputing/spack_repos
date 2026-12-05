@@ -2,6 +2,7 @@
   "py-io4dolfinx": {
     "versions": [
       "main",
+      "2.2.1",
       "2.2.0",
       "2.1.0"
     ],
@@ -68,6 +69,7 @@
   "py-fenicsx-beat": {
     "versions": [
       "main",
+      "0.16.1",
       "0.13.0",
       "0.12.0"
     ],
@@ -99,6 +101,7 @@
   "py-cardiac-geometriesx": {
     "versions": [
       "main",
+      "0.24.0",
       "0.23.1",
       "0.23.0"
     ],
@@ -110,6 +113,7 @@
   "py-fenicsx-pulse": {
     "versions": [
       "main",
+      "0.13.2",
       "0.13.0"
     ],
     "specs": [
@@ -151,11 +155,42 @@
   "py-crossbridge": {
     "versions": [
       "main",
+      "0.7.0",
       "0.6.0"
     ],
     "specs": [
       ""
     ],
     "import_name": "crossbridge"
+  },
+  "py-simcardemsx": {
+    "versions": [
+      "main",
+      "0.4.1"
+    ],
+    "specs": [
+      "^py-fenics-dolfinx%c,cxx=gcc@13.3.0"
+    ],
+    "import_name": "simcardemsx"
+  },
+  "py-cardiac-coordinates": {
+    "versions": [
+      "main",
+      "0.1.0"
+    ],
+    "specs": [
+      "^py-fenics-dolfinx%c,cxx=gcc@13.3.0",
+      "+cobiveco-files ^py-fenics-dolfinx%c,cxx=gcc@13.3.0"
+    ],
+    "import_name": "cardiac_coordinates"
+  },
+  "py-pydantic-pint": {
+    "versions": [
+      "0.7.0"
+    ],
+    "specs": [
+      ""
+    ],
+    "import_name": "pydantic_pint"
   }
 }
