@@ -25,6 +25,7 @@ class PyCrossbridge(PythonPackage):
     version("0.5.0", sha256="bbad5e67df439ee68aa043d3222f536869b23d10269280d8540a8b7772ac7923")
     version("0.6.0", sha256="70573c8a90156bac0a45a2eb95623325a4a5b8dc790e6b936645ec467d553d59")
     version("0.7.0", sha256="792c951056514d76e458a0eddf8c7d99f3439b1600e4c21a5ec1ff98a70a1ea1")
+    version("0.9.0", sha256="00f5f8cc4a91b7acc5fee3190523465eb1f6e18fe7e758d6070951e2604cde77")
 
     variant(
         "fast",

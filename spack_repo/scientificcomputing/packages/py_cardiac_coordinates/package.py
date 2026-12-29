@@ -20,6 +20,7 @@ class PyCardiacCoordinates(PythonPackage):
 
     version("main", branch="main")
     version("0.1.0", sha256="b5d150b6e5afdb378d056ea5c681984dfc330ca6766f8eeada7b14db3b614e79")
+    version("0.5.0.dev0", sha256="54281e53c6304252cf5a6175d3a8efb06bfc696c3b5606bd42814ca4f0be506d")
 
     variant(
         "cobiveco-files",

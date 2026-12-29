@@ -33,6 +33,7 @@ class PyIo4dolfinx(PythonPackage):
     version("2.1.0", sha256="99c463bbd524502c32661dc786f425fe8ee3168ae15b11e10063baec3b175718")
     version("2.2.0", sha256="1ab3119fa52863e66e830458689fb4d6bd7984452dac1fedef67193e36a00249")
     version("2.2.1", sha256="4c9a7c09a6da0c85ffc87cea9bdc0f7ba1bfa8674367f72c566789f0ef9e0a87")
+    version("2.4.0", sha256="e1d48ee8a964730895ca4135bfc7cddff8d2f7ac123c02e72d969e6518450955")
 
     variant("adios2", default=True, description="ADIOS2 backend support")
     variant("h5py", default=True, description="H5Py backend support")

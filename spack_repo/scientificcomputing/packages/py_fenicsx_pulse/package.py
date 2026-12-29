@@ -28,6 +28,7 @@ class PyFenicsxPulse(PythonPackage):
     version("0.12.0", sha256="a193ab5130415a84e649250ae1af35a4a2c48273e403e23fb7e609aacd61509b")
     version("0.13.0", sha256="58cc487b32efafff24ce7c764920750be2b43d23d608c12cdce62fca3b86f06e")
     version("0.13.2", sha256="596d92545ae3d13552d51373f5ddd9c5c2345a8cd155bd3912894390fa31137c")
+    version("0.14.0", sha256="8106eb7e96c5a2b841eccb2acdf7e78f27bd1d6a6f99fab7fdb524a30a8295b9")
 
     variant(
         "cardiac-geometries", default=True, description="Add cardiac geometries as a dependency"
