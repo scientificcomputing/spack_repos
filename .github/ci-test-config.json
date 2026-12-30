@@ -2,9 +2,8 @@
   "py-io4dolfinx": {
     "versions": [
       "main",
-      "2.2.1",
-      "2.2.0",
-      "2.1.0"
+      "2.4.0",
+      "2.2.1"
     ],
     "specs": [
       "^py-fenics-dolfinx%c,cxx=gcc@13.3.0",
@@ -58,7 +57,7 @@
   "py-scifem": {
     "versions": [
       "main",
-      "0.27.1"
+      "0.28.0"
     ],
     "specs": [
       "+adios2+petsc+biomed+hdf5 ^petsc+mumps"
@@ -69,9 +68,7 @@
   "py-fenicsx-beat": {
     "versions": [
       "main",
-      "0.16.1",
-      "0.13.0",
-      "0.12.0"
+      "0.17.2"
     ],
     "specs": [
       "^py-fenics-dolfinx%gcc@13"
@@ -81,8 +78,7 @@
   "py-gotranx": {
     "versions": [
       "main",
-      "2.11.0",
-      "2.9.0"
+      "2.13.0"
     ],
     "specs": [
       ""
@@ -101,9 +97,7 @@
   "py-cardiac-geometriesx": {
     "versions": [
       "main",
-      "0.24.0",
-      "0.23.1",
-      "0.23.0"
+      "0.28.0"
     ],
     "specs": [
       "^py-fenics-dolfinx%c,cxx=gcc@13.3.0"
@@ -113,8 +107,7 @@
   "py-fenicsx-pulse": {
     "versions": [
       "main",
-      "0.13.2",
-      "0.13.0"
+      "0.14.0"
     ],
     "specs": [
       "^py-fenics-dolfinx%c,cxx=gcc@13.3.0"
@@ -124,8 +117,7 @@
   "py-ukb-atlas": {
     "versions": [
       "main",
-      "2.2.1",
-      "2.2.0"
+      "2.4.0"
     ],
     "specs": [
       ""
@@ -135,7 +127,7 @@
   "py-fenicsx-ldrb": {
     "versions": [
       "main",
-      "0.5.0"
+      "0.7.0"
     ],
     "specs": [
       "^py-fenics-dolfinx%c,cxx=gcc@13.3.0"
@@ -145,7 +137,7 @@
   "py-dolfinx-adjoint": {
     "versions": [
       "main",
-      "0.4.1"
+      "0.4.2"
     ],
     "specs": [
       "+petsc+scifem+fenicsx-ii+moola"
@@ -155,8 +147,7 @@
   "py-crossbridge": {
     "versions": [
       "main",
-      "0.7.0",
-      "0.6.0"
+      "0.9.0"
     ],
     "specs": [
       ""
@@ -166,7 +157,7 @@
   "py-simcardemsx": {
     "versions": [
       "main",
-      "0.4.1"
+      "0.5.0"
     ],
     "specs": [
       "^py-fenics-dolfinx%c,cxx=gcc@13.3.0"
@@ -176,7 +167,7 @@
   "py-cardiac-coordinates": {
     "versions": [
       "main",
-      "0.1.0"
+      "0.5.0"
     ],
     "specs": [
       "^py-fenics-dolfinx%c,cxx=gcc@13.3.0",
@@ -192,5 +183,26 @@
       ""
     ],
     "import_name": "pydantic_pint"
+  },
+  "py-fenicsx-warp": {
+    "versions": [
+      "main",
+      "0.3.1"
+    ],
+    "specs": [
+      "^py-fenics-dolfinx%c,cxx=gcc@13.3.0"
+    ],
+    "import_name": "warp"
+  },
+  "py-odezoo": {
+    "versions": [
+      "main",
+      "0.4.1"
+    ],
+    "specs": [
+      "",
+      "+compose"
+    ],
+    "import_name": "odezoo"
   }
 }

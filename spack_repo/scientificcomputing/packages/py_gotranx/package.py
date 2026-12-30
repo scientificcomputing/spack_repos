@@ -47,6 +47,7 @@ class PyGotranx(PythonPackage):
     version("2.5.0", sha256="cd129da13e0ffee4d8491611f224fb482650868695c564e3ee6c2a1fc1feac5f")
     version("2.9.0", sha256="b34812b5594e9792fb857e5dbb3c364d5f0d1dd0ce014b464d03b4bd0e1cfb94")
     version("2.11.0", sha256="1738ba21fb93ded52228b1452462a94c5b0b6eaed75b034b071d1afe51c0479f")
+    version("2.13.0", sha256="3f53f9362312b52d5bf37031cb84d3bf94ae7c7e97516c69f10dcfe1f30c6389")
 
     # Python version and Build backend
     depends_on("python@3.9:", type=("build", "run"))

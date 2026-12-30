@@ -22,6 +22,7 @@ class PyTyper(PythonPackage):
     version("0.27.3", sha256="d0396f770a560ab1b0a8504e13b5f254b728cedb05c61cf0359e944e50ce8901")
     version("0.29.2", sha256="b1998dc5f2c3dedafa1517a9521fa944cc4dc1fadcea085d81a3b10ebcaeb075")
     version("0.29.3", sha256="8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a")
+    version("0.31.0", sha256="5ed6a7257c9486c9e0cbb9336550c675588d2c8f10e87283b86ec81f9eb84804")
 
     depends_on("python@3.10:", type=("build", "run"))
     depends_on("py-pdm-backend", type="build")

@@ -35,6 +35,7 @@ class PyScifem(PythonPackage):
     version("0.26.0", sha256="f0f755618d830db20569874eb0b94480276512b8108f347701d4b15a75259ef7")
     version("0.27.0", sha256="07df6813c5da0583d25de06e2dd6d00c76ff3d1e61c13b9c024dd93892792105")
     version("0.27.1", sha256="c3d9a95bfa415eb7ce512738ddb430e31d8117edf21dd48858c3400b80d4a86a")
+    version("0.28.0", sha256="a0a997e336156f616f344ab1d20356560f513287e8b41a6c35bb00b3eeaf1b01")
 
     variant("adios2", default=False, description="ADIOS2 support")
     variant("petsc", default=False, description="PETSc support")

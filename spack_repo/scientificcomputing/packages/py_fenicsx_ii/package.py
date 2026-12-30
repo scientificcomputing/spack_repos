@@ -26,6 +26,7 @@ class PyFenicsxIi(PythonPackage):
     version("0.4.0", sha256="e3ec634ccb34e70c77f39bd3f7498910139f57653a09ef4278461f34bd72d9d1")
     version("0.6.0", sha256="8f5c75aec84b75ed803bdf0c9d9973b0d39c521dcc524f98de346c8e2d248f86")
     version("0.9.0", sha256="61bec402ee5688adbba354db1ff6469a2a6f48103e5dbe20815a29683a9198b1")
+    version("0.11.0", sha256="4415237cea5b839be29b1bdfb3f46362f4473f7a4f7351333d6320ca27e8c9d6")
 
     variant("petsc", default=True, description="PETSc support")
 

@@ -26,6 +26,7 @@ class PySimcardemsx(PythonPackage):
     version("0.3.1", sha256="aaea1e152de655743c3a2eba2298ae643d35f4fea1b503b207d6e173ab8395ec")
     version("0.4.0", sha256="37d83b52c7ff2ee124ae21e01b9fe4ce22d25581ffd8f2b58f686ad025acec75")
     version("0.4.1", sha256="c0a2f02614723efb04ffdd50c029b16821ed54b35008cdd4a58d23b92046d275")
+    version("0.5.0", sha256="689b4603cbdfff8b0a2e5fb311ca3abef0e8ac1582100995007a6db274ee616b")
 
     depends_on("python@3.12:", type=("build", "run"))
 

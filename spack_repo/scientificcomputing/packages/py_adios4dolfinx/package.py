@@ -38,6 +38,7 @@ class PyAdios4dolfinx(PythonPackage):
         "0.10.0.post0", sha256="6a937ea4c622c63a00a0c6993fc89c93b13f25a5a2c0492776fec47ce3cee9d2"
     )
     version("0.11.0", sha256="9f00020ecebf0b24a60007319303e5cc4c204fd075c165862a715c31317ce9b2")
+    version("0.12.0", sha256="2d8ef26c93523bc3fecab57ab19d8449d94ff9fa01e1bc1556495cb379340aea")
 
     depends_on("py-packaging", type="run")
 
