@@ -47,6 +47,7 @@ class PyUkbAtlas(PythonPackage):
     version("2.2.0", sha256="2c7f39f20c0d03a632e292ee63730892d99510a389a5df18ce7b4d9ad960e15a")
     version("2.2.1", sha256="0b4b0bdd5fdc9626c21b758d16ddb0b93122d467e159149649296fd92b3172d1")
     version("2.4.0", sha256="49468971c8b73b1fa38f52f38b509de0433b3eff989f5ee0f6356008b739fd43")
+    version("2.4.1", sha256="af11651bdb30c768dda9190f617b717564e3a4638e9b73d03c3ffd0a9999a0a0")
 
     # Python version and Build backend
     depends_on("python@3.10:", type=("build", "run"))

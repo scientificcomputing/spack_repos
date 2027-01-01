@@ -23,6 +23,7 @@ class PyFenicsxWarp(PythonPackage):
     version("0.2.1", sha256="325a827a172c6d6cb970b1b38dc9d3c015429fe11e4dbbba835a3e16e115cf49")
     version("0.3.0", sha256="95725e943bba5788c4e7a6feb4275f8ab8efdcaa63d0abde6a322e002c5914ae")
     version("0.3.1", sha256="c500b867945e9734f9d0e7dd859c5ac6c97f8873327575a8b19025381c2ab4ed")
+    version("0.3.2", sha256="18b233792a8b856f8519bf6cea7f83481afe619ec1a4be3add9dc0e638f8e742")
 
     depends_on("python@3.10:", type=("build", "run"))
 

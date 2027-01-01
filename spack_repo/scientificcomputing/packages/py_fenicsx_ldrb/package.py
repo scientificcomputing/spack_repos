@@ -24,6 +24,7 @@ class PyFenicsxLdrb(PythonPackage):
     version("0.3.0", sha256="a5f70338ee97642ab5a18b509166062137dc612f3a43e63ca79316b9c08472c8")
     version("0.5.0", sha256="a9a47af4e261a3f63498d9b18c1d52c22adebba26e3328cf9e87b6849b0cf87e")
     version("0.7.0", sha256="6d647a5d2a410bf4399e10f997cc29341f2c86c3f8c0fb4a224f33fcd93243f0")
+    version("0.7.2", sha256="4f80c64a9c05609f3d3b92bc5ddbb5b220898c6aef8d9be0503eb580ca771cc6")
 
     depends_on("python@3.10:", type=("build", "run"))
 
